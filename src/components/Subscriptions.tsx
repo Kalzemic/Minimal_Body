@@ -33,7 +33,7 @@ const subscriptions = [
 ];
 
 export default function Subscriptions() {
-    const whatsappNumber = "972525772886";
+    const whatsappNumber = "972509333767";
 
     return (
         <div className="subscriptions-page" dir="rtl">

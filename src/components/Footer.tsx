@@ -16,7 +16,7 @@ export default function Footer() {
                         <h3>דברו איתנו</h3>
 
                         <a href="tel:+972509333767">
-                            052-577-2886
+                            050-933-3767
                         </a>
 
                         <a href="mailto:minimalbody24@gmail.com">
