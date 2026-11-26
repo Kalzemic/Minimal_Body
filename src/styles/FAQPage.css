@@ -118,6 +118,12 @@
     padding: 0 0 24px;
 }
 
+.faq-answer a {
+    color: #ff7b00;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 @media (max-width: 768px) {
     .faq-container {
         display: flex;

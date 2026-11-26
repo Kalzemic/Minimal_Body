@@ -28,12 +28,12 @@ export default function Footer() {
                         <h3>איפה אנחנו?</h3>
 
                         <a
-                            href="https://maps.google.com/?q=מתחם המרינה מול, אשקלון"
+                            href="https://maps.google.com/?q=מרינה מול, הנמל 9, אשקלון"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            מרינה מול, קומה 2
-                            <span>ליד מסעדת המרסה, אשקלון</span>
+                            מרינה מול, הנמל 9.
+                            <span>קומה 2, ליד מסעדת ״המרסה״ אשקלון.</span>
                         </a>
                     </div>
                 </div>

@@ -100,13 +100,12 @@ export default function ContactPage() {
                     </div>
 
                     <div className="contact-field">
-                        <label htmlFor="contact-email">אימייל</label>
+                        <label htmlFor="contact-email">אימייל (לא חובה)</label>
                         <input
                             id="contact-email"
                             type="email"
                             placeholder="example@email.com"
                             autoComplete="email"
-                            required
                             value={email}
                             onChange={(e) => setEmail(e.target.value)}
                         />

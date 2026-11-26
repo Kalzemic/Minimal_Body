@@ -1,14 +1,14 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import "../styles/FAQPage.css";
 
-const questions = [
+const questions: { question: string; answer: ReactNode }[] = [
     {
         question: "זה חדר כושר או שיעורי קבוצה?",
         answer: "שילוב של השניים – קבוצות של עד 10 מתאמנים, כשכל אחד עובד על תוכנית אישית בליווי מאמן.",
     },
     {
         question: "יש אירובי?",
-        answer: "כן, יש אופני ספינינג מקצועיים. הדגש שלנו הוא על אימוני כוח בשילוב אינטרוולים.",
+        answer: "יש במתחם אופני ספינינג והליכון, אך הדגש שלנו הוא על אימוני כוח קלאסיים.",
     },
     {
         question: "איך עובדת הגישה 24/7?",
@@ -16,11 +16,15 @@ const questions = [
     },
     {
         question: "אתם עוזרים גם בתזונה?",
-        answer: "כן, ניתן לשלב בניית תפריט אישי ומדידות היקפים.",
+        answer: (
+            <>
+                כן, <a href="#first-card">למסלולי הפרימיום שלנו</a>.
+            </>
+        ),
     },
     {
         question: "איפה אתם נמצאים?",
-        answer: 'מרינה מול אשקלון, קומה 2, ליד מסעדת "המרסה".',
+        answer: 'מרינה מול אשקלון, רחוב הנמל 9. קומה 2, ליד מסעדת "המרסה".',
     },
 ];
 

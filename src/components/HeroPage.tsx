@@ -23,7 +23,7 @@ export default function HeroPage() {
                 target="_blank"
                 rel="noopener noreferrer"
             >
-                קביעת אימון היכרות
+                דברו איתנו
                 <span aria-hidden="true">←</span>
             </a>
         </div>

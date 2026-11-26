@@ -18,7 +18,7 @@ const subscriptions = [
     },
     {
         name: "Commit",
-        commitment: "12 חודשים",
+        commitment: "שנתי",
         description: "מסגרת אימונים לטווח ארוך",
         coaching: true,
         message: "שלום, אני מעוניין בפרטים על מנוי Commit",
@@ -29,6 +29,30 @@ const subscriptions = [
         description: "למתאמנים מנוסים ללא ליווי מאמן",
         coaching: false,
         message: "שלום, אני מעוניין בפרטים על מנוי Access Only",
+    },
+    {
+        name: "Premium",
+        commitment: "3 חודשים",
+        description: "ליווי אימונים ותזונה במעקב פרונטלי בסטודיו: מדידת אחוזי שומן, מדידת היקפים, מעקב יומי ותכנית מותאמת אישית",
+        coaching: true,
+        premium: true,
+        message: "שלום, אני מעוניין בפרטים על מסלול פרימיום – שלושה חודשים",
+    },
+    {
+        name: "Premium",
+        commitment: "6 חודשים",
+        description: "ליווי אימונים ותזונה במעקב פרונטלי בסטודיו: מדידת אחוזי שומן, מדידת היקפים, מעקב יומי ותכנית מותאמת אישית",
+        coaching: true,
+        premium: true,
+        message: "שלום, אני מעוניין בפרטים על מסלול פרימיום – חצי שנתי",
+    },
+    {
+        name: "Premium",
+        commitment: "שנתי",
+        description: "ליווי אימונים ותזונה במעקב פרונטלי בסטודיו: מדידת אחוזי שומן, מדידת היקפים, מעקב יומי ותכנית מותאמת אישית",
+        coaching: true,
+        premium: true,
+        message: "שלום, אני מעוניין בפרטים על מסלול פרימיום – שנתי",
     },
 ];
 
@@ -46,13 +70,14 @@ export default function Subscriptions() {
                 </header>
 
                 <div className="subscriptions-grid">
-                    {subscriptions.map((sub) => (
+                    {subscriptions.map((sub, i) => (
                         <article
-                            key={sub.name}
+                            key={sub.message}
                             className={`subscription-card ${
                                 sub.featured ? "subscription-featured" : ""
-                            }`}
+                            } ${sub.premium ? "subscription-premium" : ""}`}
                         >
+                            {i == 0? <section id={`first-card`}></section>:<></>}
                             <div className="subscription-card-header">
                                 <h3 dir="ltr">{sub.name}</h3>
                                 <span className="subscription-commitment">
